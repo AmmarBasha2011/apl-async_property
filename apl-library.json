@@ -1,0 +1,20 @@
+{
+  "name": "async_property",
+  "package": "async-property",
+  "version": "1.0.0",
+  "title": "مكتبة async_property — مكتبة async_property للغة APL للغة APL",
+  "description": "مكتبة async_property للغة APL. كلمات عربية للغة APL تلف حزمة async_property.",
+  "entry": "async_property_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "async-property"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "async_property"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-async_property"
+}
